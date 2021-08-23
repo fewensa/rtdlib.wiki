@@ -1,4 +1,4 @@
-Since the `rtdlib` version follows [td](https://github.com/tdlib/td), a version number less than 100 is reserved for td release.
+Since the `rtdlib` version follows [td](https://github.com/tdlib/td).
 
 Version mapping
 
